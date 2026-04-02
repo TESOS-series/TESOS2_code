@@ -34,8 +34,6 @@ This repository packages internal workflows around **SWC neuronal morphology**: 
 | [`spine_alignment/`](spine_alignment/) | Confocal spine traces -> whole-cell SWC | Aligns confocal spine traces with whole-neuron SWC from the same cells: shared preprocessing (crop, scale), spine-scale rigid/refined alignment, then match-quality metrics on resampled trees and point-to-branch distances (CSV summaries; optional 3D preview). |
 | [`registration/`](registration/) | Image registration → SWC in atlas space (optional) | Uses mBrainAligner's whole-brain/multimodal image registration to align experimental volumes to a reference atlas, then applies that warp at the SWC level so neurite coordinates sit in the same atlas frame (neuron-, soma-, or spine-centric modes). Batch/Slurm wrappers still need your templates, markers, and cluster modules. |
 | [`analysis/`](analysis/) | Morphometrics & summary tables | Quantifies soma, axon, dendrite, and spine structure from SWC or derived tables and writes spreadsheet-friendly outputs for group comparisons, typically before custom plotting. |
-| [`plotting/`](plotting/) | Atlas-aware publication figures | Retrograde-style 2D/3D views with atlas overlays, schematic neuron projections, and terminal-region summaries; outputs such as SVG with explicit um/bregma/axis conventions documented alongside the code. |
-
 
 ---
 
@@ -56,7 +54,7 @@ Raw SWC
     → swc_processing (preprocess / annotate / split)
     → spine_alignment (confocal spine traces ↔ whole-cell SWC)
     → registration (align to atlas)
-    → analysis / plotting (statistics & figures)
+    → analysis (statistics)
 ```
 ![alt text](a0bb2907ca56e0d5b55d58c816e78be1.jpg)
 ---
