@@ -51,8 +51,6 @@ See each subdirectory `README.md` for exact imports and versions.
 
 ## Typical workflow
 
-### Typical pipeline (adjust per project)
-
 ```text
 Raw SWC
     → swc_processing (preprocess / annotate / split)
@@ -60,7 +58,7 @@ Raw SWC
     → registration (align to atlas)
     → analysis / plotting (statistics & figures)
 ```
-
+![alt text](a0bb2907ca56e0d5b55d58c816e78be1.jpg)
 ---
 
 ## Citations
